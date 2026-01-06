@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the DREAMER dataset paper"
+title: "DREAMER EEG Emotion Recognition Pipeline"
+authors:
+  - family-names: "EEG Research Team"
+    given-names: "Emotion Recognition"
+version: 1.0.0
+date-released: 2026-01-06
+url: "https://github.com/dreamer-eeg-emotion-recognition"
+preferred-citation:
+  type: article
+  authors:
+    - family-names: "Katsigiannis"
+      given-names: "Stamos"
+    - family-names: "Ramzan"
+      given-names: "Naeem"
+  title: "DREAMER: A Database for Emotion Recognition through EEG and ECG Signals from Wireless Low-cost Off-the-shelf Devices"
+  journal: "IEEE Journal of Biomedical and Health Informatics"
+  volume: 22
+  issue: 1
+  start: 98
+  end: 107
+  year: 2018
+  doi: "10.1109/JBHI.2017.2688239"

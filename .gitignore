@@ -1,0 +1,36 @@
+# Large data files
+DREAMER.mat
+*.mat
+DREAMER_compressed.zip
+DREAMER_parts/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Model files
+*.h5
+*.pkl
+*.joblib
+
+# Large data directories (keep structure but not content)
+Data/PREPROCESSED_MATLAB/*.mat
+Data/RAW_3D_DATASET/*.mat
+python-portable/
